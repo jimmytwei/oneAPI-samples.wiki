@@ -11,7 +11,7 @@ The code samples in this repo show you how to use DPC++ and other oneAPI tools t
   - Intel® Distribution of OpenVINO toolkit (Powered by oneAPI)
 To download see the [All tool kits](https://software.intel.com/content/www/us/en/develop/tools/oneapi/all-toolkits.html)
 # What is oneAPI
-oneAPI is an open, unified programming model built on industry standards to simplify the development and deployment of data-centric workloads across CPUs, GPUs, FPGAs, and other accelerators.
+[oneAPI](https://oneapi.com/) is an open, standards-based, multiarchitecture programming model for CPUs, GPUs, FPGAs & other accelerators. [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/overview.html) help developers build, analyze and optimize high-performance, multiarchitecture applications.
 
 Extract the most application performance on multiple types of Intel® architecture by using advanced, cross-architecture software development tools from Intel.
 
