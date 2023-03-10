@@ -6,3 +6,6 @@
 
 The os field in your sample.json file should have a format similar to the following:
 
+```
+"os":["linux", "windows"]
+```
