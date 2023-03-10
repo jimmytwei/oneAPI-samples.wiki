@@ -1,4 +1,4 @@
-To submit a new pull request, click on the `Pull requests` icon and then the `New pull request` button.
+To create a pull request, click on the `Pull requests` icon and then the `New pull request` button.
 
 <img src="https://raw.githubusercontent.com/wiki/oneapi-src/oneAPI-samples/.img/pr.jpg" width=400><br />
 <img src="https://raw.githubusercontent.com/wiki/oneapi-src/oneAPI-samples/.img/new_pr.jpg" width=400><br />
@@ -11,4 +11,4 @@ Follow the instructions in the text field and enter a description of your change
 
 <img src="https://raw.githubusercontent.com/wiki/oneapi-src/oneAPI-samples/.img/pr3.jpg"><br />
 
-That's it! Congratulations. You have now created a new pull request.
+That's it! Congratulations. You have now created a pull request.
