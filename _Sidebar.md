@@ -7,10 +7,7 @@
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repository">Fork the repository</a>
       </li>
       <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Contributing-a-New-Sample">Contributing A New Sample</a>
-      </li>
-      <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-Directory-Structure">Sample Directory Structure</a>
+        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-directory-structure">Sample directory structure</a>
       </li>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Create-a-pull-request">Create a pull request</a>
