@@ -2,7 +2,7 @@
   <li>
     <a href="https://github.com/jimmytwei/oneAPI-samples/wiki">Home</a>
   </li>
-  <li>Sample Contribution Steps<ul>
+  <li>Sample contribution steps<ul>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repository">Fork the repository</a>
       </li>
