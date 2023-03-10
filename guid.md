@@ -1,5 +1,3 @@
-### `"guid"`
-
 This is a required field used by the sample aggregation system to uniquely identify the sample. The GUID must be a unique identifier and it is the sample 
 author to assign a unique GUID to their sample.
 
