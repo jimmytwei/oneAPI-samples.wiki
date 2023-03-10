@@ -16,7 +16,7 @@
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Code-Requirements">Code Requirements</a>
       </li>
       <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Creating-a-new-pull-request">Creating a new pull request</a>
+        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Creating-a-pull-request">Creating a new pull request</a>
       </li>
     </ul>
   </li>
