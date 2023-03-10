@@ -4,7 +4,7 @@
 # What are oneAPI Code Samples
 The code samples in this repository show you how to use [SYCL](https://spec.oneapi.io/versions/latest/elements/sycl/source/index.html) and other oneAPI Tools to achieve performance improvements by taking advantage of the advanced capabilities of Intel CPUs, GPUs, FPGAs, and other accelerator technologies. These code samples are available for download through this Github repository or via the sample browsers that are bundled with the Intel® oneAPI Toolkits.
 
-If you want to obtain code samples that run on the latest released version of the [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html), using the git command, type: 
+If you want to obtain code samples that run on the latest released version of the Intel® oneAPI Toolkits, using the git command, type: 
 ```
  git clone https://github.com/oneapi-src/oneAPI-samples.git
 ```
