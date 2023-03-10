@@ -1,13 +1,11 @@
-# Making a contribution to the repository
-
 **All code sample contributions must go into the `development` branch where they will be reviewed. The `master` branch contains only code samples that work with the latest released version of the [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html).**
 
-Before submitting a new pull request, you must fork the oneAPI-samples repository. To fork the repo, click on the `Fork` icon and then select `Create a new fork`. It will take a few seconds for the fork to be created. If you previously forked the repo, continue [here](#fork_exists).
+Before submitting a pull request, you must fork the oneAPI-samples repository. To fork the repo, click on the `Fork` icon and then select `Create a new fork`. It will take a few seconds for the fork to be created. If you previously forked the repo, continue [here](#fork_exists).
 
 <img src="https://raw.githubusercontent.com/wiki/oneapi-src/oneAPI-samples/.img/fork.jpg" width=400>
 <br /><br />
 
-When creating a new fork, make sure that the `Copy the master branch only` checkbox is unchecked before the `Create fork` button is clicked. 
+When creating a fork, make sure that the `Copy the master branch only` checkbox is unchecked before the `Create fork` button is clicked. 
 
 <img src="https://raw.githubusercontent.com/wiki/oneapi-src/oneAPI-samples/.img/fork2.jpg" width=700>
 <br /><br />
