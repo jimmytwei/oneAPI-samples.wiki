@@ -1,4 +1,4 @@
-`os` is a required array field that specifies which operating systems that the sample can be built and run. Supported array elements are:
+`os` is a required array field that specifies which operating systems the sample can be built and run. Supported array elements are:
 
 * "linux"
 * "windows"
