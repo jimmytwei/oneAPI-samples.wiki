@@ -1,6 +1,6 @@
 <ul>
   <li>
-    <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/">Home</a>
+    <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Welcome-to-oneAPI-Code-Samples">Home</a>
   </li>
   <li>
     <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/DPCpp">DPC++ what is it?</a>
