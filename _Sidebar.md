@@ -4,10 +4,10 @@
   </li>
   <li>Sample Contribution Steps<ul>
       <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Contributing-a-New-Sample">Contributing A New Sample</a>
+        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repository">Fork the repository</a>
       </li>
       <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repository">Fork the repository</a>
+        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Contributing-a-New-Sample">Contributing A New Sample</a>
       </li>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-Directory-Structure">Sample Directory Structure</a>
