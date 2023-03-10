@@ -26,7 +26,7 @@
       <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/categories">categories</a>
     </li>
     <li>
-      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/categories">description</a>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/description">description</a>
     </li>
     <li>
       <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/expertise">expertise</a>
