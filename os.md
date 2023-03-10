@@ -1,0 +1,8 @@
+`os` is a required array field that specifies which operating systems that the sample can be built and run. Supported array elements are:
+
+* "linux"
+* "windows"
+* "darwin"
+
+The os field in your sample.json file should have a format similar to the following:
+
