@@ -17,7 +17,7 @@
   <li>sample.json</li>
   <ul>
     <li>
-      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample-json-specification"> Specification
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample-json-specification">Specification</a>
     </li>
     <li>
       <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample-json-categories-array">Categories</a>
