@@ -14,16 +14,40 @@
       </li>
     </ul>
   </li>
-  <li>sample.json</li>
+  <li>sample.json fields</li>
   <ul>
     <li>
-      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample-json-specification">Specification</a>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/guid">guid</a>
     </li>
     <li>
-      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample-json-categories-array">Categories</a>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/name">name</a>
     </li>
     <li>
-      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample-json-ci-test-object">CI Test Object</a>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/categories">categories</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/categories">description</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/expertise">expertise</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/toolchain">toolchain</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/os">os</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/targetDevice">targetDevice</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/builder">builder</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/languages">languages</a>
+    </li>
+    <li>
+      <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/ciTests">ciTests</a>
     </li>
   </ul>
   <li>
