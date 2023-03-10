@@ -2,10 +2,10 @@
 
 * "linux"
 * "windows"
-* "darwin"
+* "darwin" (for macOS)
 
 The os field in your sample.json file should have a format similar to the following:
 
 ```JSON
-"os": ["linux", "windows"]
+"os": ["linux", "windows", "darwin"]
 ```
