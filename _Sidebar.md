@@ -10,7 +10,7 @@
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Github-Steps-for-Contribution">GitHub Steps for Contribution</a>
       </li>
       <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repo">Fork the repo</a>
+        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repository">Fork the repository</a>
       </li>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-Directory-Structure">Sample Directory Structure</a>
