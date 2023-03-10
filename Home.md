@@ -17,4 +17,4 @@ Alternatively, you can download a zip file containing a stable version of the re
 4. After downloading the file, unzip the repository contents.
 
 # Contributing to oneAPI Code Samples
-We welcome your suggestions for new samples as well as contributions from the community. If you find corrections that should be made or if you have a new sample that you would like to contribute, please follow [these instructions](https://github.com/oneapi-src/oneAPI-samples/wiki/Github-Steps-for-Contribution) on how to fork this repository and make a new pull request.
+We welcome contributions from the community as well as your suggestions for new samples. If you find corrections that should be made or if you have a new sample that you would like to contribute, please follow [these instructions](https://github.com/oneapi-src/oneAPI-samples/wiki/Github-Steps-for-Contribution) on how to fork this repository and make a new pull request.
