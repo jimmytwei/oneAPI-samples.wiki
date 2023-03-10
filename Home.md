@@ -1,12 +1,5 @@
 # What is oneAPI
-[oneAPI](https://oneapi.com/) is an open, standards-based, multiarchitecture programming model for CPUs, GPUs, FPGAs and other accelerators. The [Intel® oneAPI](https://www.intel.com/content/www/us/en/developer/tools/oneapi/overview.html) product family includes:
-
-* Industry-leading compilers
-* Performance libraries
-* Analyzer and debugger tools
-* Domain-specific toolkits, including libraries and accelerated workload tools
-
-[Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html) help developers build, analyze and optimize high-performance, multiarchitecture applications.
+[oneAPI](https://oneapi.com/) is an open, standards-based, multiarchitecture programming model for CPUs, GPUs, FPGAs and other accelerators. [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html) help developers build, analyze, and optimize high-performance, cross-architecture applications on CPUs and XPUs with best-in-class compilers, performance libraries, frameworks, and analysis and debug tools.
 
 # What are oneAPI Code Samples
 The code samples in this repository show you how to use [SYCL](https://spec.oneapi.io/versions/latest/elements/sycl/source/index.html) and other oneAPI Tools to achieve performance improvements by taking advantage of the advanced capabilities of Intel CPUs, GPUs, FPGAs, and other accelerator technologies. These code samples are available for download through this Github repository or via the sample browsers that are bundled with the Intel® oneAPI Toolkits.
