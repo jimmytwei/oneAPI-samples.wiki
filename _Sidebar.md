@@ -2,9 +2,6 @@
   <li>
     <a href="https://github.com/jimmytwei/oneAPI-samples/wiki">Home</a>
   </li>
-  <li>
-    <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/DPCpp">DPC++ what is it?</a>
-  </li>
   <li>New Sample Submission <ul>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Contributing-a-New-Sample">Contributing A New Sample</a>
