@@ -2,6 +2,6 @@
 
 You can use [https://www.guidgenerator.com](https://www.guidgenerator.com) to generate a guid for your sample. Check the `Uppercase` and `Hyphens` boxes and then click on the `Generate some GUIDs!` button. The guid field in your sample.json file should have a format similar to the following:
 
-```
+```JSON
 "guid": "01234567-89AB-CDEF-0123-456789ABCDEF"
 ```
