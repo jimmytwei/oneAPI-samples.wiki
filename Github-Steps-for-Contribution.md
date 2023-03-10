@@ -1,15 +1,3 @@
-# Getting the latest oneAPI code samples
-
-If you want to obtain code samples that run on the latest released version of the [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html), using the git command, type: 
-```
- git clone https://github.com/oneapi-src/oneAPI-samples.git
-```
-
-If you already have the git repo cloned but need to update the local branch, type:
-```
- git pull master
-```
-
 # Making a contribution to the repository
 
 **All code sample contributions must go into the `development` branch where they will be reviewed. The `master` branch contains only code samples that work with the latest released version of the [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html).**
