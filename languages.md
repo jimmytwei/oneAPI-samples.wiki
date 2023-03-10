@@ -4,7 +4,7 @@
 * { "fortran": {} }
 * { "python": {} }
 
-Please use the { "cpp": {} } object for both C and C++ project types.
+Please use the `{ "cpp": {} }` object for both C and C++ project types.
 
 The languages field in your sample.json file should have a format similar to the following:
 
