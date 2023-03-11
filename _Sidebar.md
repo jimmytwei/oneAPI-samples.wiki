@@ -20,6 +20,7 @@
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/builder">builder</a></li>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/categories">categories</a></li>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/ciTests">ciTests</a></li>
+    <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/dependencies">dependencies</a></li>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/description">description</a></li>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/expertise">expertise</a></li>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/guid">guid</a></li>
