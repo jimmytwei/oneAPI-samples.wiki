@@ -1,4 +1,4 @@
-`targetDevice` is a required array field containing the type(s) of hardware offloading that the sample is intended to showcase. Supported array elements are:
+`targetDevice` is a required array field containing the type(s) of device offloading that the sample is intended to showcase. Supported array elements are:
 
 * `CPU`
 * `GPU`
