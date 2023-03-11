@@ -1,8 +1,8 @@
 `targetDevice` is a required array field that describes the type of hardware the sample is intended to showcase. Supported array elements are:
 
-* CPU
-* GPU
-* FPGA
+* `CPU`
+* `GPU`
+* `FPGA`
 
 The targetDevice field in your sample.json file should have a format similar to the following:
 
