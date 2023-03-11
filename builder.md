@@ -13,4 +13,4 @@ Specifying `ide` in the builder array means the code sample contains IDE specifi
 
 Specifying `make` in the builder array means the code sample includes a `Makefile` or `makefile` in the sample's root folder.
 
-> **NOTE:** More than one "builder" can be specified in the builder array. The order of the array elements is important, as the samples browsers will evaluate the list of provided builders in the order presented by the array.
+> More than one "builder" can be specified in the builder array. The order of the array elements is important, as the samples browsers will evaluate the list of provided builders in the order presented by the array.
