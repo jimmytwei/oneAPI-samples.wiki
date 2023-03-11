@@ -13,7 +13,7 @@ Specifying `cmake` in the builder array means that the code sample is a CMake ma
 
 Specifying `ide` in the builder array means the code sample contains specific project files that will be imported into the IDE (i.e. a Visual Studio solution file or an Eclipse project file is included with the code sample).
 
-Specifying `make` in the builder array means the code sample includes a `Makefile` or `makefile` in the sample's root folder.
+Specifying `make` in the builder array means the code sample includes a `Makefile` in the sample's root folder.
 
 > More than one "builder" can be specified in the builder array. The order of the array elements is important, as the samples browsers will evaluate the list of provided builders in the order presented by the array.
 
