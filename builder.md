@@ -11,7 +11,7 @@ Specifying `cmake` in the builder array means that the code sample is a CMake ma
 
 > If the builder field is not specified in the sample.json file, `cmake` will be the default builder.
 
-Specifying `ide` in the builder array means the code sample contains IDE specific project files that will be imported into the IDE (i.e. a Visual Studio solution file or an Eclipse project file is included with the code sample).
+Specifying `ide` in the builder array means the code sample contains specific project files that will be imported into the IDE (i.e. a Visual Studio solution file or an Eclipse project file is included with the code sample).
 
 Specifying `make` in the builder array means the code sample includes a `Makefile` or `makefile` in the sample's root folder.
 
