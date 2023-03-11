@@ -1,6 +1,6 @@
 # What are the sample browsers
 
-The sample browsers are tools for delivering oneAPI code samples. The sample browser uses fields from the `sample.json` file to understand how to display the samples and how to create oneAPI code samples on your system.
+The sample browsers are tools for delivering oneAPI code samples. It is included with the [Intel® oneAPI Toolkits](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html). The sample browser uses fields from the `sample.json` file to display the samples and to create oneAPI code samples on your system.
 
 There are currently four sample browsers
 
