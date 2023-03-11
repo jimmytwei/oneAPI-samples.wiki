@@ -1,4 +1,4 @@
-`builder` is an optional array field that indicates the preferred builder. The possible values are:
+`builder` is an optional array field that indicates the preferred builder to be used by the sample browsers. The possible values are:
 
 * `cli`
 * `cmake`
