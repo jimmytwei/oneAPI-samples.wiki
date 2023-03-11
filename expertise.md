@@ -6,7 +6,7 @@
 * `Code Optimization`
 * `Reference Designs and End to End`
 
-**Only one of the above values should be used.**
+> Only one of the above values should be used.
 
 The expertise field in your sample.json file should have a format similar to the following:
 
