@@ -5,7 +5,7 @@
 * `ide`
 * `make`
 
-Specifying `cli` in the builder array will make the code sample visible in both the oneapi-cli tool and Visual Studio Code. The Visual Studio and Eclipse sample browsers will not display it in their list of available samples.
+Specifying `cli` in the builder array will make the code sample visible in both the oneapi-cli tool and Visual Studio Code. The Visual Studio and Eclipse sample browsers will not display the sample in their list of available samples.
 
 Specifying `cmake` in the builder array means that the code sample is a CMake managed project and that a `CMakeLists.txt` file is present in the sample's root folder.
 
