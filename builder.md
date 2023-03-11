@@ -15,6 +15,8 @@ Specifying `make` in the builder array means the code sample includes a `Makefil
 
 > More than one "builder" can be specified in the builder array. The order of the array elements is important, as the samples browsers will evaluate the list of provided builders in the order presented by the array.
 
+The builder field in your sample.json file should have a format similar to the following:
+
 ```JSON
 "builder": [ "ide", "make" ]
 ```
