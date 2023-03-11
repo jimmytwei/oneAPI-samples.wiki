@@ -15,6 +15,9 @@
       <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Create-a-pull-request">Create a pull request</a></li>
     </ul>
   </li>
+  <li>
+    <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-browsers">Sample browsers</a>
+  </li>
   <li>sample.json fields</li>
   <ul>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/builder">builder</a></li>
@@ -30,7 +33,4 @@
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/targetDevice">targetDevice</a></li>
     <li><a href="https://github.com/jimmytwei/oneAPI-samples/wiki/toolchain">toolchain</a></li>
   </ul>
-  <li>
-    <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-Browser">Sample Browser</a>
-  </li>
 </ul>
