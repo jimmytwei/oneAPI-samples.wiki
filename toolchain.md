@@ -1,4 +1,4 @@
-`toolchain` is an optional array field to tell the IDE which compiler to use for generating IntelliSense (Visual Studio) or Content Assist (Eclipse) hints. **It is not used to specify the compiler that should be used for building the sample project.** The possible values are:
+`toolchain` is an optional array field letting the IDE know which compiler to use for generating IntelliSense (Visual Studio) or Content Assist (Eclipse) hints. **It is not used to specify the compiler that should be used for building the sample project.** The possible values are:
 
 * `dpcpp`
 * `dpcpp-cl` (Windows only)
