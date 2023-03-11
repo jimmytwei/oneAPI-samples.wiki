@@ -2,12 +2,24 @@
   <li>
     <a href="https://github.com/jimmytwei/oneAPI-samples/wiki">Home</a>
   </li>
-  <li>Sample contribution steps<ul>
+  <li>Sample contribution steps
+    <ul>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Fork-the-repository">Fork the repository</a>
       </li>
       <li>
-        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Sample-folder-structure">Sample folder structure</a>
+        <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Required-folder-structure">Required folder structure</a>
+      </li>
+      <li>Required files
+        <ul>
+          <li>
+            <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/README.md">README.md</a>
+          </li>
+          <li>
+            <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/sample.json">sample.json</a>
+          </li>
+        </ul>
+      </li>
       </li>
       <li>
         <a href="https://github.com/jimmytwei/oneAPI-samples/wiki/Create-a-pull-request">Create a pull request</a>
