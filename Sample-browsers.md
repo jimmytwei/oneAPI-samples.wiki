@@ -2,7 +2,7 @@
 
 The sample browsers are tools for delivering oneAPI code samples. The sample browser uses fields from the `sample.json` file to understand how to display the samples and how to create oneAPI code samples on your system.
 
-There are currently four sample browsers"
+There are currently four sample browsers
 
  * [Eclipse samples browser plugin](https://software.intel.com/content/www/us/en/develop/documentation/get-started-with-intel-oneapi-base-linux/top/run-a-sample-project-using-an-ide.html) (Linux dev systems)
  * ["Visual Studio" samples browser extension](https://software.intel.com/content/www/us/en/develop/documentation/get-started-with-intel-oneapi-base-windows/top/run-a-sample-project-using-an-ide.html) (Windows dev systems)
