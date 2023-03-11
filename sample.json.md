@@ -44,3 +44,5 @@ Each code sample must have a sample.json file. An example of a sample.json file 
   "expertise": "Getting Started"
 }
 ```
+
+Before submitting a pull request, please use the sample_json_validator.py script to verify that your sample.json file is valid. 
