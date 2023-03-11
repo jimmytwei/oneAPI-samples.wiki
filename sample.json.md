@@ -1,4 +1,4 @@
-Each code sample must have a sample.json file. A typical sample.json file (this one from [matrix_mul](https://github.com/oneapi-src/oneAPI-samples/tree/master/DirectProgramming/C%2B%2BSYCL/DenseLinearAlgebra/matrix_mul)) may look something like this:
+Each code sample must have a sample.json file. A typical sample.json file (this one from [matrix_mul](https://github.com/oneapi-src/oneAPI-samples/tree/master/DirectProgramming/C%2B%2BSYCL/DenseLinearAlgebra/matrix_mul)) may look something like:
 
 ```JSON
 {
