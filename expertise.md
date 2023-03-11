@@ -1,4 +1,4 @@
-`expertise` is a required string field that describes what category the sample is classified under. The possible values are:
+`expertise` is a required string field indicating what category the sample is classified under. The possible values are:
 
 * `Getting Started`
 * `Tutorial`
